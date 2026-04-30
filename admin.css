@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    scroll-behavior: smooth;
+    padding: 0;
+}
+body{
+   display:flex;
+   user-select: none;
+    flex-direction: column;
+    align-items: center;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    justify-content: space-between;
+}
+
+:root{
+      --ink: hsla(0, 0%, 0%, 0.849);
+      --bg: #f5f0e8;
+      --fg: #c8973a;
+      --hover: #e8c97a;
+      --danger: rgb(131, 4, 4);
+      --gold-pale: #f7eed8;
+      --dark:#2a2820;
+      --muted: #7a7570;
+      --white: #f5f5f5;
+      --radius: 10px;
+      --sh:hsla(0, 0%, 0%, 0.212);
+    }
+    header{
+      width: 100%;
+      color: var(--ink);  
+      display: flex;
+      justify-content: space-around;
+      margin-top: 6px;
+      align-items: center;
+      position: sticky;
+      border-bottom: 2px solid var(--dark);
+      top: 0;
+      background-color: var(--bg);
+      z-index: 100;
+    }
+    header button{
+    height: 25px;        
+    border: none;
+    color: var(--ink);
+    font-weight: 600;
+    border-radius: 4px;
+    background-color: var(--fg);
+    width: 75px;
+    }
+    .user{
+        display: flex;
+        flex-direction: column;
+        width: 95%;
+        margin: auto;
+    }
+    .user .vitals{
+        margin-top: 1rem;
+        padding: 1%;
+        background-color: var(--bg);
+        border-radius: 4px;
+        box-shadow: 2px 2px var(--sh);
+        color: var(--fg);
+    }
+    .vitals h3{
+        text-align: center;
+        color: var(--ink);
+    }
+    .actions{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+    }
+    .actions form{
+        flex: 1;
+        padding: 2%;
+        border-radius: 4px;
+        margin-top: 1rem;
+        box-shadow: 2px 2px var(--sh);
+        background-color: var(--bg);
+    }
+    .actions form input, .actions form button{
+        width: 85%;
+        font-size: 1rem;
+        border-radius: 4px;
+        border: 1px solid var(--ink);
+        background: none;
+        padding: 1%;
+    }
+    .actions form button{
+        background-color: var(--fg);
+        border: none;
+        font-weight: 800;
+        border-radius: 4px;
+    }
+    .actions form:nth-of-type(2) button{
+       background-color: var(--danger);
+       color: var(--white);
+    }
+    .preferences a{
+        text-align: center;
+        text-decoration: none;
+        color: var(--muted);
+    }
+    .preferences{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        margin-top: 1rem;
+        background-color: var(--bg);
+        box-shadow: 2px 2px var(--sh);
+        border-radius: 4px;
+    }
+    @media screen and (max-width:768px) {
+        .actions{
+            flex-direction: column;
+        }
+        .actions form{
+            width: 96%;
+        }
+    }

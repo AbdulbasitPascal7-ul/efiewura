@@ -1,0 +1,119 @@
+
+    *{
+    margin: 0;
+    padding: 0;
+}
+body{
+   
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    justify-content: space-between;
+    background-color: var(--gold-pale);
+    user-select: none;
+    height: 100vh;
+    width: 96vw;
+    margin:  auto;
+    scroll-behavior: smooth;
+}
+:root{
+      --ink: hsla(0, 0%, 0%, 0.849);
+      --bg: #f5f0e8;
+      --fg: #c8973a;
+      --hover: #e8c97a;
+      --gold-pale: #f7eed8;
+      --dark:#2a2820;
+      --muted: #7a7570;
+      --white: #f5f5f5;
+      --radius: 10px;
+      --sh:hsla(0, 0%, 0%, 0.212);
+    }
+    header{
+      width: 95vw;
+      color: var(--ink);  
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      border-radius: 6px;
+      margin-bottom: .5rem;
+      margin: auto;
+      position: sticky;
+      top: 0;
+      margin-bottom: 1rem;
+      background-color: var(--gold-pale);
+      box-shadow: 2px 2px var(--sh);
+      z-index: 100;
+    }
+    main{
+        height: 94vh;
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        flex-direction: column;
+    }
+    main .textbox{
+        background-color: var(--muted);
+        border-radius: 4px;
+        width: 98.0%;
+        bottom: 0;
+        position: sticky;
+        z-index: 100;
+        
+    }
+    .messages{
+        display: flex;
+        flex-direction: column;
+    }
+    .userMessage,
+    .chatMessage{
+        position: sticky;
+        right: 0;
+        padding: 1%;
+        margin-bottom: 4px;
+        min-width: 90%;
+        justify-content: end;
+        color: var(--gold-pale);
+        border-radius: 8px;
+        margin-top: 0;
+    }
+    .userMessage p,
+    .chatMessage p{
+        background-color: var(--ink);
+        width: 50%;
+        float: right;
+        border-radius: 8px;
+        padding: 2%;
+    }
+    .chatMessage p{
+     float: left;
+     box-shadow: 2px 2px var(--sh);
+     color: var(--ink);
+     background: none;
+    }
+    
+    .textbox form{
+        padding: 10px 10px;
+        width: 90%;
+        margin: auto;
+    }
+    .textbox form textarea{
+        padding: 1%;
+        width: 100%;
+        margin: auto;
+    }
+    button{
+        float:right;
+        width: 100px;
+        height: 25px;
+        background-color: var(--ink);
+        color: var(--fg);
+        margin-top: -30px;
+        border-radius: 4px;
+        border: none;
+        z-index: 100;
+        position: sticky;
+    }
+    @media screen and (max-width:768px) {
+        .textbox form{
+            width: 90%;
+        
+        }
+    }
