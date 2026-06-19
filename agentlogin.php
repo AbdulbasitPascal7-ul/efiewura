@@ -19,7 +19,7 @@
     <form  method="POST" action="">
         <h4>Personal Details</h4>
         <label for="email">Please Enter Your Email:</label><br>
-        <input type="email" name="email" id="email" placeholder="abdulbasitilias@icloud.com" required><br><br>
+        <input type="email" name="email" id="email" placeholder="johndoe@gmail.com" required><br><br>
         <label for="phone">Please Enter Your Password:</label><br>
         <input type="password" name="password" id="password" ><br><br>
         <button>Login</button>
